@@ -1,0 +1,13 @@
+participant_id,session,date,time,block_name,block_number,trial_in_block,trial_overall,pair_id,image_a,image_b,image_left,image_right,position_swapped,question,response_key,choice_side,chosen_image,rt
+001,000,2026-02-17,17:17:41,Preference,1,1,1,3,C-H_img.png,C-L_img.png,C-L_img.png,C-H_img.png,True,Which room do you prefer overall?,f,left,C-L_img.png,0.922397
+001,000,2026-02-17,17:17:41,Preference,1,2,2,1,A-H_img.png,A-L_img.png,A-L_img.png,A-H_img.png,True,Which room do you prefer overall?,j,right,A-H_img.png,0.462351
+001,000,2026-02-17,17:17:41,Preference,1,3,3,4,D-H_img.png,D-L_img.png,D-H_img.png,D-L_img.png,False,Which room do you prefer overall?,f,left,D-H_img.png,0.343476
+001,000,2026-02-17,17:17:41,Preference,1,4,4,2,B-H_img.png,B-L_img.png,B-H_img.png,B-L_img.png,False,Which room do you prefer overall?,j,right,B-L_img.png,0.665155
+001,000,2026-02-17,17:17:41,Spaciousness,2,1,5,4,D-H_img.png,D-L_img.png,D-H_img.png,D-L_img.png,False,Which room feels more spacious?,j,right,D-L_img.png,0.225062
+001,000,2026-02-17,17:17:41,Spaciousness,2,2,6,1,A-H_img.png,A-L_img.png,A-L_img.png,A-H_img.png,True,Which room feels more spacious?,f,left,A-L_img.png,0.773565
+001,000,2026-02-17,17:17:41,Spaciousness,2,3,7,3,C-H_img.png,C-L_img.png,C-L_img.png,C-H_img.png,True,Which room feels more spacious?,f,left,C-L_img.png,0.369745
+001,000,2026-02-17,17:17:41,Spaciousness,2,4,8,2,B-H_img.png,B-L_img.png,B-H_img.png,B-L_img.png,False,Which room feels more spacious?,j,right,B-L_img.png,0.349552
+001,000,2026-02-17,17:17:41,Anxiety,3,1,9,2,B-H_img.png,B-L_img.png,B-L_img.png,B-H_img.png,True,Which room feels more anxiety-inducing?,f,left,B-L_img.png,0.330836
+001,000,2026-02-17,17:17:41,Anxiety,3,2,10,4,D-H_img.png,D-L_img.png,D-H_img.png,D-L_img.png,False,Which room feels more anxiety-inducing?,j,right,D-L_img.png,0.25399
+001,000,2026-02-17,17:17:41,Anxiety,3,3,11,1,A-H_img.png,A-L_img.png,A-L_img.png,A-H_img.png,True,Which room feels more anxiety-inducing?,f,left,A-L_img.png,0.221595
+001,000,2026-02-17,17:17:41,Anxiety,3,4,12,3,C-H_img.png,C-L_img.png,C-H_img.png,C-L_img.png,False,Which room feels more anxiety-inducing?,j,right,C-L_img.png,0.229154
